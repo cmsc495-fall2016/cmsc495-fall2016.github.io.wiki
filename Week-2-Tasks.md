@@ -4,7 +4,7 @@ What is this project supposed to do?
 
 Be specific.
 
-# jhelphenstine -- I'm interpreting this as a call for formal system requirements, in the vein of "the system shall permit a user to..."
+\# jhelphenstine -- I'm interpreting this as a call for formal system requirements, in the vein of "the system shall permit a user to..."
 
 The specification should include scenarios (HINT, HINT)!
 
